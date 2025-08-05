@@ -6,6 +6,7 @@ export { MainContentRouter } from "./layout/MainContentRouter";
 export { SummaryCards } from "./ui/SummaryCards";
 export { HoldingsTable } from "./ui/HoldingsTable";
 export { PlaceholderTab } from "./ui/PlaceholderTab";
+export { UserInfo } from "./ui/userInfo";
 
 // Modal Components
 export { AddTransactionModal } from "./modals/AddTransactionModal";
